@@ -1,65 +1,78 @@
 # Scalable-Enterprise-Network-Architecture-VLAN-EIGRP-DHCP-DNS-HTTP-
 
-##  Project Overview
+## 📌 Project Overview
 
-This project demonstrates a scalable enterprise network built in Cisco Packet Tracer. The network includes multiple VLANs, dynamic routing using EIGRP, centralized DHCP configuration, DNS resolution, HTTP web hosting, and remote management using Telnet (VTY lines).
+This project demonstrates a large-scale enterprise network built in Cisco Packet Tracer. The topology consists of:
 
-The objective was to simulate real-world enterprise communication between departments while ensuring proper segmentation, routing, and service accessibility.
+- 4 Routers  
+- 14 Switches (7 distribution/client switches + 7 access switches)  
+- Centralized Server Infrastructure  
+- 33 VLAN Networks  
+
+The network implements VLAN segmentation, inter-VLAN routing, dynamic routing using EIGRP, centralized DHCP configuration, DNS resolution, HTTP web hosting, and remote management using Telnet (VTY lines).
+
+All routers are remotely accessible via Telnet for administrative control.
+
+The objective was to simulate real-world enterprise communication between multiple departments while ensuring scalability, segmentation, routing efficiency, and service accessibility across 33 VLAN networks.
 
 ---
 
-##  Technologies Used
+## 🛠 Technologies Used
 
-- VLAN Configuration  
+- VLAN Configuration (33 VLAN Networks)  
 - Inter-VLAN Routing  
 - EIGRP (Enhanced Interior Gateway Routing Protocol)  
 - DHCP (Dynamic Host Configuration Protocol)  
 - DNS Server Configuration  
 - HTTP Web Server  
-- Telnet (VTY Line Configuration)  
+- Telnet (VTY Line Configuration for Remote Management)  
 - Cisco Router & Switch CLI  
 
 ---
 
 ## 🌐 Network Features
 
-### 1️⃣ VLAN Segmentation
+### 1️⃣ Large-Scale VLAN Segmentation
 
-- Multiple VLANs created for departmental isolation  
-- Access ports assigned appropriately  
-- Trunk links configured between switches  
+- 33 VLANs created for departmental and logical segmentation  
+- 14 switches deployed for structured access and distribution  
+- Access and trunk ports configured appropriately  
+- Traffic isolation between multiple network segments  
 
 ### 2️⃣ Dynamic Routing (EIGRP)
 
-- EIGRP configured between routers  
-- Automatic route advertisement  
+- EIGRP configured across 4 routers  
+- Automatic route advertisement between VLAN networks  
 - Verified using `show ip route`  
+- Ensured scalable and efficient inter-network communication  
 
-### 3️⃣ DHCP Configuration
+### 3️⃣ Centralized DHCP Configuration
 
-- Automatic IP allocation for client devices  
+- Automatic IP allocation for all VLAN networks  
 - Proper default gateway and DNS assignment  
+- Reduced manual configuration overhead  
 
-### 4️⃣ DNS & HTTP Server
+### 4️⃣ DNS & HTTP Services
 
 - DNS A Record configured (`www.ab.in → 172.16.18.4`)  
-- Web server hosted and accessed via browser  
+- Web server hosted within server VLAN  
+- Domain-based access verified through browser  
 
-### 5️⃣ Telnet Remote Access
+### 5️⃣ Remote Router Management
 
-- VTY line configuration enabled  
-- Password authentication configured  
-- Remote router login verified  
+- VTY line configuration enabled on all 4 routers  
+- Password-based Telnet authentication configured  
+- Remote administrative access successfully tested  
 
 ---
 
-##  Testing & Verification
+## 🧪 Testing & Verification
 
-- Successful inter-VLAN communication using ICMP  
-- EIGRP routes visible in routing table  
-- DHCP IP assignment verified  
-- Website accessible via domain name  
-- Telnet login successful between routers  
+- Successful communication across 33 VLAN networks  
+- EIGRP routes visible for all remote networks  
+- DHCP IP assignment verified across multiple VLANs  
+- Website accessible via domain name resolution  
+- Remote Telnet login verified on all routers
 
 ---
 
